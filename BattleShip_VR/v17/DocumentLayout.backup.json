@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vrhod\\source\\repos\\BattleShip_VR\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3E78C737-5AD4-4214-8C76-2CE10EE04797}|BattleShip_VR.vcxproj|C:\\Users\\vrhod\\source\\repos\\BattleShip_VR\\BattleShip_VR.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3E78C737-5AD4-4214-8C76-2CE10EE04797}|BattleShip_VR.vcxproj|solutionrelative:BattleShip_VR.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E78C737-5AD4-4214-8C76-2CE10EE04797}|BattleShip_VR.vcxproj|C:\\Users\\vrhod\\source\\repos\\BattleShip_VR\\Battleship_Board.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3E78C737-5AD4-4214-8C76-2CE10EE04797}|BattleShip_VR.vcxproj|solutionrelative:Battleship_Board.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Battleship_Board.txt",
+              "DocumentMoniker": "C:\\Users\\vrhod\\source\\repos\\BattleShip_VR\\Battleship_Board.txt",
+              "RelativeDocumentMoniker": "Battleship_Board.txt",
+              "ToolTip": "C:\\Users\\vrhod\\source\\repos\\BattleShip_VR\\Battleship_Board.txt",
+              "RelativeToolTip": "Battleship_Board.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-11T19:52:32.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BattleShip_VR.cpp",
+              "DocumentMoniker": "C:\\Users\\vrhod\\source\\repos\\BattleShip_VR\\BattleShip_VR.cpp",
+              "RelativeDocumentMoniker": "BattleShip_VR.cpp",
+              "ToolTip": "C:\\Users\\vrhod\\source\\repos\\BattleShip_VR\\BattleShip_VR.cpp",
+              "RelativeToolTip": "BattleShip_VR.cpp",
+              "ViewState": "AgIAABsAAAAAAAAAAAAMwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-11T19:51:06.234Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
